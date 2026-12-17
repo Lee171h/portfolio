@@ -13,7 +13,7 @@
 2. 사용한 라이브러리
 - Swiper 14.0.1  https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js
  
-3. 참고 
+3. 참고 사이트
 - Swiper 공식 문서
 
 - 1112 수업내용, 3주차 모달 만들기
