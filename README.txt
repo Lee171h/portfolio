@@ -4,7 +4,8 @@
 - Header: 상단 고정 네비게이션 + 768px 이하 햄버거 메뉴	
 - About: 프로필 사진 (본인 사진이 없어서 일러스트로 대체) 및 자기소개
 - Skills: Swiper 라이브러리를 활용한 보유 언어 카드 슬라이드
-- Projects: 프로젝트 카드 목록 및 카드 클릭 시 상세 모달
+- Projects: 프로젝트 사진 + 설명
+- Contact: 클릭버튼(애니메이션) + 연락처 모달
 - 애니메이션: 
 	직접 - 반응형 메뉴바 햄버거 클릭 시 X로 바뀌는 애니메이션, 메뉴에 마우스를 올		려두면 1.1배 커지는 애니메이션, contact부분 마우스 올려두면 1.1배 커지는 		애니메이션
 	라이브러리 - Swiper 14.0.1 (skills 부분 카드 슬라이드)
@@ -12,8 +13,10 @@
 2. 사용한 라이브러리
 - Swiper 14.0.1  https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js
  
-3. 참고 사이트
+3. 참고 
 - Swiper 공식 문서
+
+- 1112 수업내용, 3주차 모달 만들기
 
 - 이미지 출처
 https://pixabay.com/ko/photos/%EC%96%B4%EB%A6%B0%EC%9D%B4-%EB%82%98%EB%AC%B4-%EB%B3%B4%EB%93%9C%EC%9B%8C%ED%81%AC-%EC%82%B0-%ED%92%8D%EA%B2%BD-10501283/
