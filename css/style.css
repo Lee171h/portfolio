@@ -1,0 +1,466 @@
+body {
+    margin: 0;
+}
+
+section {
+    padding-top: 80px;
+}
+
+/*헤더 시작*/
+
+header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(25, 98, 25, 0.9);
+    color: white;
+    padding: 16px;
+    position: relative;
+}
+
+.portfolio {
+    display: flex;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    font-size: 18px;
+}
+
+.menu a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin-right: 10px;
+    transition: transform 0.3s ease;
+}
+
+.menu a:hover {
+    transform: scale(1.1);
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 21px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+.hamburger span {
+    height: 3px;
+    width: 100%;
+    background-color: white;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.hamburger.active span:nth-child(1) { transform: translateY(9px) rotate(45deg); }
+.hamburger.active span:nth-child(2) { opacity: 0; }
+.hamburger.active span:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
+
+/*히어로 시작*/
+
+.hero-box {
+    display: flex;
+    max-width: 700px;
+    margin: 100px auto;
+    align-items: center;
+    border: solid 1px lightgray;
+    border-radius: 10px;
+    height: 300px;
+    background-image: url(../images/hero.jpg);
+    background-size: cover;
+    background-position: 50% 40%;
+    flex-direction: column;
+}
+
+.hero-box h1{
+    font-size: 35px;
+    margin-top: 60px;
+    color: white;
+}
+
+.hero-box span{
+    margin-top: 5px;
+    font-size: 25px;
+    color: white;
+}
+
+/*어바웃 시작*/
+
+#about h1{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about {
+    display: flex;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.picture {
+    display: flex;
+    height: 300px;
+    width: 250px;
+    border: 1px dashed gray;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    margin: 80px auto;
+    background-image: url(../images/profile.jpg);
+    background-size: cover;
+    background-size: 300%;
+    background-position: 50% 10%;
+}
+
+.info {
+    display: flex;
+    max-width: 500px;
+    flex-direction: column;
+    margin: 100px auto;
+    font-size: 25px;
+    gap: 50px;
+}
+
+/*스킬스 시작*/
+
+#skills h1{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/*여기부터 swiper 라이브러리*/
+
+.swiper {
+    max-width: 700px;
+    height: 300px;
+    border: solid 1px gray;
+    border-radius: 10px;
+    margin: 100px auto;
+}
+
+.swiper-slide {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    gap: 30px;
+}
+
+.swiper-slide img {
+    max-width: 200px;
+    display: flex;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.swiper-pagination-bullet {
+    width: 20px;
+    height: 20px;
+    text-align: center;
+    line-height: 20px;
+    font-size: 12px;
+    color: #000;
+    opacity: 1;
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.swiper-pagination-bullet-active {
+    color: #fff;
+    background: #007aff;
+}
+
+/*여기까지*/
+
+.sodyd {
+    display: flex;
+    width: 400px;
+    height: 200px;
+    flex-direction: column;
+    gap: 30px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/*프로젝트 시작*/
+
+#projects h1{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#projects span{
+    margin: 10px;
+    text-align: center;
+}
+
+.p1, .p2, .p3 {
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 100px auto;
+}
+
+.p1, .p2 {
+    border-bottom: dashed 1px gray;
+}
+
+#projects img {
+    max-width: 800px;
+    width: 800px;
+    display: flex;
+    height: auto;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.aud {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.tjfaud {
+    font-size: 20px;
+}
+
+/*컨택 시작*/
+
+#contact h1{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact {
+    display: flex;
+    max-width: 400px;
+    border: dashed 1px gray;
+    border-radius: 10px;
+    padding: 60px 120px;
+    margin: 100px auto;
+    gap: 30px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(25, 98, 25, 0.9);
+    color: white;
+    transition: transform 0.3s ease;
+}
+
+.contact:hover {
+    transform: scale(1.1);
+    color: lightgreen;
+}
+
+#contact span{
+    font-size: 28px;
+}
+
+.overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.overlay.show {
+  display: flex;
+}
+
+.modal-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+}   
+
+/*푸터 시작*/
+
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.footer{
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: rgba(25, 98, 25, 0.9);
+    color: white;
+    padding: 5px;
+}
+
+.date {
+    margin-left: auto;
+}
+
+@media (max-width:768px) {
+
+    /*헤더 시작*/
+
+    .hamburger{
+        display: flex;
+    }
+
+    .menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        text-align: center;
+        top:100%;
+        left: 0;
+        right: 0;
+        background-color: rgba(25, 98, 25, 0.9);
+        padding: 20px;  
+        font-size: 18px;
+    }
+
+    .menu li {
+        border-bottom: 1px solid white;
+        padding-bottom: 20px;
+    }
+
+    .menu a {
+        display: inline-block;
+        color: white;
+        text-decoration: none;
+        transition: transform 0.3s ease;
+    }
+
+    .menu a:hover {
+        transform: scale(1.1);
+    }
+
+
+    .menu.active {
+        display: flex;
+    }
+
+    /*어바웃 시작*/
+
+    .about {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 20px;
+        gap: 30px; 
+    }
+
+    .picture {
+        height: 150px;
+        width: 125px;
+        margin: 30px auto;
+    }
+
+    .info {
+        flex-direction: column;
+        margin: 10px auto;
+        font-size: 18px;
+        gap: 10px;
+    }
+
+    /*스킬스 시작*/
+
+    .swiper {
+        width: 90%;
+        max-width: 700px;
+        height: auto;
+        border: solid 1px gray;
+        border-radius: 10px;
+    }
+    
+    .swiper-slide {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 30px 20px;
+        gap: 20px;
+        box-sizing: border-box;
+    }
+
+    .swiper-slide img {
+        max-width: 120px;
+        max-height: 120px;
+    }
+
+    .sodyd {
+        display: flex;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        flex-direction: column;
+        gap: 30px;
+        font-size: 15px;
+        font-weight: bold;
+        margin-bottom: 40px;
+        box-sizing: border-box;
+    }
+
+    /*프로젝트 시작*/
+
+    #projects img {
+        max-width: 100%;
+        width: 100%;
+        display: flex;
+        height: auto;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+    .aud {
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    .tjfaud {
+        font-size: 18px;
+    }
+
+    /*컨택 시작*/
+
+    .contact {
+        display: flex;
+        max-width: 200px;
+        border: dashed 1px gray;
+        border-radius: 10px;
+        padding: 30px 60px;
+        flex-direction: column;
+        margin: 100px auto;
+        gap: 30px;
+    }
+
+
+    #contact span{
+        display: flex;
+        font-size: 18px;
+    }
+
+}
